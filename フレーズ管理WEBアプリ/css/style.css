@@ -1,0 +1,92 @@
+/* ===== 全体 ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #73a5bc;
+  margin: 0;
+  padding: 0;
+  color: rgb(75, 72, 72);
+}
+
+/* ===== ヘッダー ===== */
+header {
+  background-color: #9dcfcc;
+  padding: 15px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+/* ===== レイアウト ===== */
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+
+/* ===== 入力エリア ===== */
+.input-area {
+  background: rgb(175, 199, 207);
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.input-area h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+ 
+}
+
+/* 入力欄 */
+textarea,
+.input-area input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* ボタン */
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #5f8fa3;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ===== 履歴 ===== */
+.history {
+  background: rgb(175, 199, 207);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.history h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.history-item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.buttons {
+  margin-top: 5px;
+}
